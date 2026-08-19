@@ -24,11 +24,11 @@ export default function RecipeApp() {
         <div className="mb-8 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <h1 className="text-4xl font-extrabold tracking-tighter">
-              My Recipes
+              Mis Rcts
             </h1>
 
             <p className="mt-1 text-sm text-gray-500">
-              Browse your favorite recipes
+              Explora tus recetas favoritas
             </p>
           </div>
 
@@ -42,7 +42,7 @@ export default function RecipeApp() {
             <input
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              placeholder="Search recipes..."
+              placeholder="Buscar recetas..."
               className="h-11 w-full rounded-xl border border-gray-200 bg-white pl-10 pr-4 text-sm outline-none transition focus:border-gray-400 focus:ring-2 focus:ring-gray-100"
             />
           </div>
